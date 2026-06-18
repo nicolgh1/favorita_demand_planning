@@ -1,3 +1,13 @@
+## Data Source
+
+This project uses the Favorita Grocery Sales Forecasting dataset from Kaggle.
+
+Dataset:
+https://www.kaggle.com/competitions/favorita-grocery-sales-forecasting
+
+Due to licensing and repository size constraints, raw data files are not included in this repository.
+
+
 favorita-demand-planning/
 │
 ├── README.md

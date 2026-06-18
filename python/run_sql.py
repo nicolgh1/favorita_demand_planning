@@ -1,11 +1,14 @@
 from sqlalchemy import text
 from db_connection import get_engine
 
+# Run from project root:
+# python3 python/run_sql.py
+
 engine = get_engine()
 
 sql_files = [
-    "../sql/02_schema.sql",
-    "../sql/03_tables_raw.sql"
+    "sql/02_schema.sql",
+    "sql/03_tables_raw.sql"
 ]
 
 for file_path in sql_files:
