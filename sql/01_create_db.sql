@@ -1,0 +1,1 @@
+CREATE DATABASE favorita_demand;
